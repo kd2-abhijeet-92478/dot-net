@@ -1,0 +1,12 @@
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.deps.json
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.dll
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.pdb
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.sourcelink.json
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.dll
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\refint\MathsLib.dll
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.pdb
+C:\Users\Admin\Desktop\Personal_git\.net\Assignment4\MathsLib\obj\Debug\net8.0\ref\MathsLib.dll
